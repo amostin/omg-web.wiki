@@ -33,3 +33,5 @@ Dans chaque dossier, lancer :
 puis 
 `npm start app.js`
 
+# Résultat prévu : 
+![image](https://user-images.githubusercontent.com/40889985/178850496-d165ac1e-272c-416d-a6ed-0087002c7146.png)
